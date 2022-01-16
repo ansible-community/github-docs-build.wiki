@@ -1,0 +1,27 @@
+# `_shared-docs-build-push.yml`
+## Ansible collection docs build (Push)
+
+### Jobs
+| ID  | Name | Permissions |
+| --- | ---- | ----------- |
+| `build-ansible-docs` | Build Ansible Docs | <ul><li><strong>contents</strong>: <code>read</code></li> |
+
+<hr />
+
+### Inputs
+| Name (✅required) | Type | Default | Description |
+| ----------------- | ---- | ------- | ----------- |
+| `collection-name` | string | <code>${{ github.event.repository.name }}</code> | The collection name in the form namespace.collection. |
+| `collection-path` | string |  | This is the relative path component of the collection in question, for example community/general. |
+| `python` | string | <code>3.9</code> | The version of Python to install. |
+| `ansible-ref` | string | <code>milestone</code> | The ref from which to install ansible, for example "stable-2.12" or "milestone". |
+| `init-dest-dir` | string |  | A directory relative to the checkout where the init process has already been run. |
+| `artifact-name` | string | <code>${{ github.event.repository.name }}_docs_${{ github.sha }}</code> | The name of the artifact to upload. |
+
+<hr />
+
+### Outputs
+| Name | Description |
+| ---- | ----------- |
+| `artifact-name` | The same artifact name as passed in, available as an output. |
+| `artifact-url` | The URL to the build artifacts. |
