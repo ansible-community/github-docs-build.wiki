@@ -20,6 +20,12 @@
 
 <hr />
 
+### Secrets
+| Name (✅required) | Description |
+| ----------------- | ----------- |
+
+<hr />
+
 ### Outputs
 | Name | Description |
 | ---- | ----------- |

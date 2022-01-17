@@ -17,6 +17,13 @@
 
 <hr />
 
+### Secrets
+| Name (✅required) | Description |
+| ----------------- | ----------- |
+| `SURGE_TOKEN`✅ | The token used for publishing to surge. |
+
+<hr />
+
 ### Outputs
 | Name | Description |
 | ---- | ----------- |
