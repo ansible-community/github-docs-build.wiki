@@ -16,6 +16,9 @@
 | `python` | string | <code>3.9</code> | The version of Python to install. |
 | `ansible-ref` | string | <code>milestone</code> | The ref from which to install ansible, for example "stable-2.12" or "milestone". |
 | `init-dest-dir` | string |  | A directory relative to the checkout where the init process has already been run. |
+| `init-lenient` | boolean | <code>False</code> | Use the lenient option during build init. Has no effect if init-dest-dir is supplied. |
+| `init-fail-on-error` | boolean | <code>False</code> | Use the fail-on-error option during build init. Has no effect if init-dest-dir is supplied. |
+| `init-antsibull-version` | string |  | The version of antsibull to use during build init. Has no effect if init-dest-dir is supplied.<br />If not supplied, the latest version from PyPI is used. If supplied, must be a git ref from the antsibull repository.<br /> |
 | `artifact-name` | string | <code>${{ github.event.repository.name }}_docs_${{ github.sha }}</code> | The name of the artifact to upload. |
 
 <hr />

@@ -9,6 +9,9 @@ Sets up various requirements and preparation for building Ansible docs. Requires
 | `dest-dir` | <code>${{ runner.temp }}/docsbuild</code> | The destination directory for preparing the build environment. Note that this must be within the Workspace for hashes to be calculated. |
 | `collections` |  | Limit the docs build to one or more collections, in the form namespace.collection.<br />Multiple collections should be separated by spaces.<br />If this isn't limited, then all collections in the collections path will be included in the built docs.<br /> |
 | `skip-init` | <code>false</code> | If 'true', dest-dir will be assumed to already be initialized, so this action will only install<br />antsibull and the contents of the requirements.txt file in dest-dir.<br /> |
+| `fail-on-error` | <code>false</code> | Corresponds to the --fail-on-error flag in antsibull. Fails if plugins cannot be parsed.<br />Has no effect if skip-init is true.<br /> |
+| `lenient` | <code>false</code> | Corresponds to the --lenient flag for antsibull sphinx-init.<br />By default, the build process will fail on warnings unless this is set to 'true'.<br />Has no effect if skip-init is true.<br /> |
+| `antsibull-version` |  | The version of antsibull to install. When set, it refers to a git ref from which to install.<br />If not set, the latest version from PyPI is installed.<br /> |
 
 <hr />
 
