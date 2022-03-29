@@ -14,7 +14,7 @@
 | `collection-name` | string | <code>${{ github.event.repository.name }}</code> | The collection name in the form namespace.collection. |
 | `collection-path` | string |  | This is the relative path component of the collection in question, for example community/general. |
 | `python` | string | <code>3.9</code> | The version of Python to install. |
-| `ansible-ref` | string | <code>milestone</code> | The ref from which to install ansible, for example "stable-2.12" or "milestone". |
+| `ansible-ref` | string | <code>stable-2.13</code> | The ref from which to install ansible, for example "stable-2.13" or "milestone". |
 | `init-dest-dir` | string |  | A directory relative to the checkout where the init process has already been run. |
 | `init-lenient` | boolean | <code>False</code> | Use the lenient option during build init. Has no effect if init-dest-dir is supplied. |
 | `init-fail-on-error` | boolean | <code>False</code> | Use the fail-on-error option during build init. Has no effect if init-dest-dir is supplied. |
