@@ -20,6 +20,7 @@
 | `init-fail-on-error` | boolean | <code>False</code> | Use the fail-on-error option during build init. Has no effect if init-dest-dir is supplied. |
 | `init-antsibull-docs-version` | string |  | The version of antsibull-docs to use during build init. Has no effect if init-dest-dir is supplied.<br />If not supplied, the latest version from PyPI is used. If supplied, must be a git ref from the antsibull-docs repository.<br /> |
 | `artifact-name` | string | <code>${{ github.event.repository.name }}_docs_${{ github.sha }}</code> | The name of the artifact to upload. |
+| `extra-collections` | string |  | A space separated list of additional collections to install prior to building the documentation. |
 
 <hr />
 
