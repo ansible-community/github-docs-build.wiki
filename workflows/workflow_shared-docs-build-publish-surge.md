@@ -4,7 +4,7 @@
 ### Jobs
 | ID  | Name | Permissions |
 | --- | ---- | ----------- |
-| `build-ansible-docs` | Publish to Surge.sh | <ul><li><strong>contents</strong>: <code>read</code></li> |
+| `publish-surge` | Publish to Surge.sh | <ul><li><strong>contents</strong>: <code>read</code></li> |
 
 <hr />
 
