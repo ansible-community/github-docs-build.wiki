@@ -15,10 +15,12 @@
 | `collection-path` | string |  | This is the relative path component of the collection in question, for example community/general. |
 | `python` | string | <code>3.9</code> | The version of Python to install. |
 | `ansible-ref` | string | <code>stable-2.13</code> | The ref from which to install ansible, for example "stable-2.13" or "milestone". |
+| `build-ref` | string |  | The ref from this repository to check out and build.<br />The default is the default of the actions/checkout action.<br /> |
 | `init-dest-dir` | string |  | A directory relative to the checkout where the init process has already been run. |
 | `init-lenient` | boolean | <code>False</code> | Use the lenient option during build init. Has no effect if init-dest-dir is supplied. |
 | `init-fail-on-error` | boolean | <code>False</code> | Use the fail-on-error option during build init. Has no effect if init-dest-dir is supplied. |
 | `init-antsibull-docs-version` | string |  | The version of antsibull-docs to use during build init. Has no effect if init-dest-dir is supplied.<br />If not supplied, the latest version from PyPI is used. If supplied, must be a git ref from the antsibull-docs repository.<br /> |
+| `artifact-upload` | boolean | <code>True</code> | Whether or not to upload the build as an artifact. |
 | `artifact-name` | string | <code>${{ github.event.repository.name }}_docs_${{ github.sha }}</code> | The name of the artifact to upload. |
 | `extra-collections` | string |  | A space separated list of additional collections to install prior to building the documentation. |
 
