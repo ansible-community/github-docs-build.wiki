@@ -35,7 +35,7 @@ To start, we will create an orphan branch with no content:
 git switch --orphan gh-pages
 ```
 
-This should create a completely empty branch. Some files that were `.gitignore`d in your repository may show up; be sure not to add or commmit those.
+This should create a completely empty branch. Some files that were `.gitignore`d in your repository may show up; be sure not to add or commit those.
 
 Now we need to push the branch, but to do so there needs to be at least one commit.
 
