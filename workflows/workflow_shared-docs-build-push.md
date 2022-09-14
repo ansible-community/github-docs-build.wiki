@@ -23,6 +23,7 @@
 | `artifact-upload` | boolean | <code>True</code> | Whether or not to upload the build as an artifact. |
 | `artifact-name` | string | <code>${{ github.event.repository.name }}_docs_${{ github.sha }}</code> | The name of the artifact to upload. |
 | `extra-collections` | string |  | A space separated list of additional collections to install prior to building the documentation. |
+| `provide-link-targets` | string |  | A newline separated list of link targets that should not cause reference errors. A small RST file will be created during the build which contains these labels. |
 
 <hr />
 
