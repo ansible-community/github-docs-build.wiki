@@ -24,6 +24,7 @@
 | `artifact-name` | string | <code>${{ github.event.repository.name }}_docs_${{ github.sha }}</code> | The name of the artifact to upload. |
 | `extra-collections` | string |  | A space separated list of additional collections to install prior to building the documentation. |
 | `provide-link-targets` | string |  | A newline separated list of link targets that should not cause reference errors. A small RST file will be created during the build which contains these labels. |
+| `intersphinx-links` | string |  | A newline separated list of entries to add to the intersphinx_mapping in the generated conf.py.<br />Use the syntax `identifier:https://server/path` to add the identifier `identifier` with URL<br />`https://server/path`.<br /> |
 
 <hr />
 

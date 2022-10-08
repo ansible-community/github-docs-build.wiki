@@ -13,6 +13,7 @@ Sets up various requirements and preparation for building Ansible docs. Requires
 | `lenient` | <code>false</code> | Corresponds to the --lenient flag for antsibull-docs sphinx-init.<br />By default, the build process will fail on warnings unless this is set to 'true'.<br />Has no effect if skip-init is true.<br /> |
 | `antsibull-docs-version` |  | The version of antsibull-docs to install. When set, it refers to a git ref from which to install.<br />If not set, the latest version from PyPI is installed.<br /> |
 | `provide-link-targets` |  | A newline separated list of link targets that should not cause reference errors. A small RST file will be created during the build which contains these labels. |
+| `intersphinx-links` |  | A newline separated list of entries to add to the intersphinx_mapping in the generated conf.py.<br />Use the syntax `identifier:https://server/path` to add the identifier `identifier` with URL<br />`https://server/path`.<br /> |
 
 <hr />
 
