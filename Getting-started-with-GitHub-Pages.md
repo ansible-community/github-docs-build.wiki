@@ -50,7 +50,7 @@ Since the root of our Pages site will not actually host the collection documenta
     </head>
     <body>
         <h1>
-            The page been moved to <a href="https://owner.github.io/repository/branch/main/">https://owner.github.io/repository/branch/main/</a>
+            The page has been moved to <a href="https://owner.github.io/repository/branch/main/">https://owner.github.io/repository/branch/main/</a>
         </h1>
     </body>
 </html>
