@@ -25,6 +25,7 @@
 | `extra-collections` | string |  | A space separated list of additional collections to install prior to building the documentation. |
 | `provide-link-targets` | string |  | A newline separated list of link targets that should not cause reference errors. A small RST file will be created during the build which contains these labels. |
 | `intersphinx-links` | string |  | A newline separated list of entries to add to the intersphinx_mapping in the generated conf.py.<br />Use the syntax `identifier:https://server/path` to add the identifier `identifier` with URL<br />`https://server/path`.<br /> |
+| `squash-hierarchy` | boolean | <code>False</code> | If 'true', the collection documentation will be created at top-level and not in a subdirectory `namespace/collection_name/`.<br />Has no effect if init-dest-dir is supplied.<br /> |
 
 <hr />
 
