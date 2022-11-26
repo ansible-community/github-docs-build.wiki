@@ -19,6 +19,7 @@
 | `init-lenient` | boolean | <code>False</code> | Use the lenient option during build init. Has no effect if init-dest-dir is supplied.<br />This is only passed to the HEAD build. The BASE build always runs with `true`.<br /> |
 | `init-fail-on-error` | boolean | <code>False</code> | Use the fail-on-error option during build init. Has no effect if init-dest-dir is supplied.<br />This is only passed to the HEAD build. The BASE build always runs with `false`.<br /> |
 | `init-antsibull-docs-version` | string |  | The version of antsibull-docs to use during build init. Has no effect if init-dest-dir is supplied.<br />If not supplied, the latest version from PyPI is used. If supplied, must be a git ref from the antsibull-docs repository.<br /> |
+| `init-antsibull-docs-repository` | string | <code>ansible-community/antsibull-docs</code> | When init-antsibull-docs-version is specified, this is the GitHub repository to which init-antsibull-docs-version refers.<br />Has no effect if init-dest-dir is supplied, or if init-antsibull-docs-version is not supplied.<br /> |
 | `artifact-name` | string | <code>${{ github.event.repository.name }}_docs_${{ github.event.pull_request.head.sha }}</code> | The name of the artifact to upload. |
 | `diff-size-limit` | number | <code>60000</code> | The max size of the diff, past which it will be truncated. |
 | `sort-files` | boolean | <code>True</code> | If true, sort the trimmed and rendered list of files. |
