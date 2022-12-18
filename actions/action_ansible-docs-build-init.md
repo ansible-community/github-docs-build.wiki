@@ -16,6 +16,14 @@ Sets up various requirements and preparation for building Ansible docs. Requires
 | `provide-link-targets` |  | A newline separated list of link targets that should not cause reference errors. A small RST file will be created during the build which contains these labels. |
 | `intersphinx-links` |  | A newline separated list of entries to add to the intersphinx_mapping in the generated conf.py.<br />Use the syntax `identifier:https://server/path` to add the identifier `identifier` with URL<br />`https://server/path`.<br /> |
 | `squash-hierarchy` | <code>false</code> | If 'true', the collection documentation will be created at top-level and not in a subdirectory `namespace/collection_name/`.<br />This is only possible if 'collections' contains exactly one collection.<br /> |
+| `index-rst-source` |  | Copy the provided file to `rst/index.rst` intead of templating a default one.<br /> |
+| `project` |  | Sets the `project` value in the Sphinx configuration.<br /> |
+| `copyright` |  | Sets the `copyright` value in the Sphinx configuration.<br /> |
+| `title` |  | Sets the `title` and `html_short_title` values in the Sphinx configuration.<br />If `html-short-title` is also specified, only `title` will be set to the value<br />specified here.<br /> |
+| `html-short-title` |  | Sets the `html_short_title` value in the Sphinx configuration. If not specified,<br />the value of `title` will be used.<br /> |
+| `extra-conf` |  | A newline separated list of `key=value` entries that will be added to the generated<br />`conf.py`.<br /> |
+| `extra-html-context` |  | A newline separated list of `key=value` entries that will be added to the generated<br />`conf.py` in `html_context`<br /> |
+| `extra-html-theme-options` |  | A newline separated list of `key=value` entries that will be added to the generated<br />`conf.py` in `html_theme_options`<br /> |
 
 <hr />
 
