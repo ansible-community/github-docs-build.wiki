@@ -29,6 +29,7 @@
 | `init-extra-conf` | string |  | A newline separated list of `key=value` entries that will be added to the generated<br />`conf.py`.<br /> |
 | `init-extra-html-context` | string |  | A newline separated list of `key=value` entries that will be added to the generated<br />`conf.py` in `html_context`<br /> |
 | `init-extra-html-theme-options` | string |  | A newline separated list of `key=value` entries that will be added to the generated<br />`conf.py` in `html_theme_options`<br /> |
+| `init-append-conf-py` | string |  | If provided, this text will be appended to the generated `conf.py` as-is.<br /> |
 | `artifact-upload` | boolean | <code>True</code> | Whether or not to upload the build as an artifact. |
 | `artifact-name` | string | <code>${{ github.event.repository.name }}_docs_${{ github.sha }}</code> | The name of the artifact to upload. |
 | `extra-collections` | string |  | A space separated list of additional collections to install prior to building the documentation. |

@@ -24,6 +24,7 @@ Sets up various requirements and preparation for building Ansible docs. Requires
 | `extra-conf` |  | A newline separated list of `key=value` entries that will be added to the generated<br />`conf.py`.<br /> |
 | `extra-html-context` |  | A newline separated list of `key=value` entries that will be added to the generated<br />`conf.py` in `html_context`<br /> |
 | `extra-html-theme-options` |  | A newline separated list of `key=value` entries that will be added to the generated<br />`conf.py` in `html_theme_options`<br /> |
+| `append-conf-py` |  | If provided, this text will be appended to the generated `conf.py` as-is.<br /> |
 
 <hr />
 

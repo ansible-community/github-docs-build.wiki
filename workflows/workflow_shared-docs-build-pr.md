@@ -28,6 +28,7 @@
 | `init-extra-conf` | string |  | A newline separated list of `key=value` entries that will be added to the generated<br />`conf.py`.<br /> |
 | `init-extra-html-context` | string |  | A newline separated list of `key=value` entries that will be added to the generated<br />`conf.py` in `html_context`<br /> |
 | `init-extra-html-theme-options` | string |  | A newline separated list of `key=value` entries that will be added to the generated<br />`conf.py` in `html_theme_options`<br /> |
+| `init-append-conf-py` | string |  | If provided, this text will be appended to the generated `conf.py` as-is.<br /> |
 | `artifact-name` | string | <code>${{ github.event.repository.name }}_docs_${{ github.event.pull_request.head.sha }}</code> | The name of the artifact to upload. |
 | `diff-size-limit` | number | <code>60000</code> | The max size of the diff, past which it will be truncated. |
 | `sort-files` | boolean | <code>True</code> | If true, sort the trimmed and rendered list of files. |
