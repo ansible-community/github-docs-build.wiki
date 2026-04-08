@@ -1,27 +1,29 @@
 # Terminology
+
 Some of the terms can be confusing if you're not already well-versed with GitHub Actions.
 
 ## GitHub Actions
+
 This is the name of GitHub's CI system in general, sometimes abbreviated GHA, sometimes shortened to "actions" in sentences, but this can be confusing due to the meaning of an "action" within the system.
 
 ## [Workflow](https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions#workflows)
 
 This is the top-level of what you define within GHA. The workflow is a single document that specifies:
 
-* The _triggers_ (events) that cause it to be executed.
-* The _jobs_ that execute, along with with the relationship between jobs (dependency).
+*   The *triggers* (events) that cause it to be executed.
+*   The *jobs* that execute, along with with the relationship between jobs (dependency).
 
 ## [Job](https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions#jobs)
 
-A job is a set of steps to execute. The job is also the unit that gets run on a specific _runner_ (virtual machine).
+A job is a set of steps to execute. The job is also the unit that gets run on a specific *runner* (virtual machine).
 
 Other than dependency relationships and concurrency limits, jobs execute in parallel.
 
 ## Step
 
-A step is a unit of execution (task) within an individual job. The `run` step (which runs commands on the runner) is built in. 
+A step is a unit of execution (task) within an individual job. The `run` step (which runs commands on the runner) is built in.
 
-Other steps use the `uses` keyword and reference an _action_ to execute.
+Other steps use the `uses` keyword and reference an *action* to execute.
 
 ## [Action](https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions#actions)
 
@@ -33,9 +35,9 @@ When an action is referenced in a step, it also includes a specific ref in the s
 
 Actions can be written as one of 3 types:
 
-* NodeJS
-* Docker
-* Composite
+*   NodeJS
+*   Docker
+*   Composite
 
 Since the GitHub runner application is NodeJS, actions written in node are kind of the "native" type.
 
@@ -56,15 +58,19 @@ A calling workflow can define additional jobs that have its own steps (jobs that
 We can relate the pieces of GitHub Actions to Ansible terms. The analogy is not perfect, but may be helpful nonetheless.
 
 ## Workflow == Playbook
-The workflow, like an Ansible playbook, is a single document containing one or more _plays_.
+
+The workflow, like an Ansible playbook, is a single document containing one or more *plays*.
 
 ## Job == Play
+
 The job is similar to a play: it defines where things will run and some other properties about the run.
 
 ## Steps == Tasks
+
 The `steps` in a job are like the `tasks` in a play, each performing some action (in the general sense).
 
 ## Actions == Modules/Roles
+
 A GitHub action could be thought of like an Ansible module: it's some code that does something, accepts inputs (options), provides outputs (return).
 
 A composite action could be thought of somewhat similarly to an Ansible role, in the sense that you can invoke it as a single step (task) via `include_role` in your job (play), and it's made up of several steps (tasks). A slight difference is that Ansible will show each task in the role individually, and GitHub will mostly show the composite action's steps' output combined as a single step.

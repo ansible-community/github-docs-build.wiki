@@ -4,7 +4,7 @@ There is a [shared workflow for publishing to GitHub Pages](https://github.com/a
 
 This is intended to be an opinionated, specific way of doing so that supports multiple simultaneous docs builds within a single GitHub Pages site, not a general workflow to have a high degree of customizability.
 
-The reason for that, is that the bulk of the "work" of publishing to GH pages is handled by a single action, [peaceiris/actions-gh-pages](https://github.com/peaceiris/actions-gh-pages), which can be used directly if you wish to do something simpler or more custom. 
+The reason for that, is that the bulk of the "work" of publishing to GH pages is handled by a single action, [peaceiris/actions-gh-pages](https://github.com/peaceiris/actions-gh-pages), which can be used directly if you wish to do something simpler or more custom.
 
 Alternatively, "publishing" to GitHub Pages is done via commit and push, so if you want to skip the action you can similarly put something together using git commands.
 
@@ -13,15 +13,16 @@ Or this workflow can have the `destination-dir` overridden, which is really wher
 ## About the convention used
 
 When `destination-dir` is not set, this workflow puts docs into sub-directories in the published site based on the event:
-- for a pull request, the site is published to `/pr/XX` where `XX` is the PR number, for example: `/pr/123`
-- for a push to a branch, the site is published to `/branch/NAME`, for example: `/branch/main` or `/branch/stable-3`
-- for a push to a tag, the site is published to `/tag/TAG`, for example: `/tag/3.21.7`
+
+*   for a pull request, the site is published to `/pr/XX` where `XX` is the PR number, for example: `/pr/123`
+*   for a push to a branch, the site is published to `/branch/NAME`, for example: `/branch/main` or `/branch/stable-3`
+*   for a push to a tag, the site is published to `/tag/TAG`, for example: `/tag/3.21.7`
 
 Since the consumer of the workflow completely controls the triggers of their calling workflow, anyone who wants to limit which sites get published can do so by limiting the workflow triggers (triggering on only PRs or pushes, limiting the branches and tags, etc.); this does not need customization in the workflow.
 
 # Setting up GitHub Pages for the first time
 
-If your repository already has GitHub Pages set up, it might be best to post a [Q&A Discussion](https://github.com/ansible-community/github-docs-build/discussions) first if you have anything existing you would like to preserve, or if you have a specific way in mind that deviates from what is described here.
+If your repository already has GitHub Pages set up, it might be best to post a [Q\&A Discussion](https://github.com/ansible-community/github-docs-build/discussions) first if you have anything existing you would like to preserve, or if you have a specific way in mind that deviates from what is described here.
 
 ## Enabling GitHub Pages
 
@@ -84,9 +85,9 @@ If you clone your repo directly push to `origin`, or adjust as needed.
 
 If you have permissions to enable Pages, then pushing the branch may have been enough to enable Pages automatically. A new GitHub Actions workflow will have triggered to take care of building and publishing pages (this is not a workflow you can edit, but you can watch its progress along with other workflows).
 
-To check for sure, visit the repository settings and click Pages on the left side navigation. 
+To check for sure, visit the repository settings and click Pages on the left side navigation.
 
-Enabling Pages is done by choosing a branch and a folder. The `gh-pages` branch should be chosen, with `/ (root)` as the folder. 
+Enabling Pages is done by choosing a branch and a folder. The `gh-pages` branch should be chosen, with `/ (root)` as the folder.
 
 ![image](https://user-images.githubusercontent.com/1260690/166176547-7ad87759-1b7a-4829-a29e-5331413d72a9.png)
 
